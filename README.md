@@ -1,5 +1,6 @@
 ![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=FWEEaaaa1)
 ## Sup.
+
 <br> (Notice: I am actively limiting my discord usage. You may not see me on any of my discord accounts for a while during certain times
 <br> If you wish to contact me, please view my guns.lol page for my socials or use my emails.)
 
