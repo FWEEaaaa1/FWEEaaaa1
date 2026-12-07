@@ -1,5 +1,6 @@
 ![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=FWEEaaaa1)
 ## Sup.
+## (Notice: I am actively limiting my discord usage. You may not see me on any of my discord accounts for a while during certain times. If you wish to contact me with a higher chance for a response, please view my guns.lol page for my socials, or email any of my email addresses (they are on my guns.lol page and near to the bottom of this readme.md file. Thank you!)
 [![Discord Presence](https://lanyard.cnrad.dev/api/1406714617488740424)](https://discord.com/users/1406714617488740424)
 
 <br> (check out my guns.lol page: https://guns.lol/jobbo)
