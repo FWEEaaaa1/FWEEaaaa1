@@ -2,6 +2,7 @@
 ## Sup.
 <br> (Notice: I am actively limiting my discord usage. You may not see me on any of my discord accounts for a while during certain times
 <br> If you wish to contact me, please view my guns.lol page for my socials or use my emails.)
+
 [![Discord Presence](https://lanyard.cnrad.dev/api/1406714617488740424)](https://discord.com/users/1406714617488740424)
 
 <br> (check out my guns.lol page: https://guns.lol/jobbo)
